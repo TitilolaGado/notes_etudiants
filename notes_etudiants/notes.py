@@ -12,3 +12,9 @@ def calculer_moyenne():
    print(f"Moyenne de la classe: {moyenne:.2f}")
    return moyenne   
     
+    def afficher_notes()
+if not etudiants:
+      prints("Aucun étudiant.")
+   return
+for e in etudiants:
+    print(f"-{e['note']}/20")   
